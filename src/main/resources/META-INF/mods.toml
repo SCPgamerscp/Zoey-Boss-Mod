@@ -1,0 +1,35 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="${mod_name}"
+authors="ZoeyBoss"
+description='''
+朽ちた聖堂の屍姫 ゾーイ（Zoey）を追加するボスModです。
+GeckoLib 4製のハイポリモデル（表情16種・専用モーション15種・第2フェーズ発光対応）と、
+全14種の攻撃技・ホーリーブレイク弱点スタン・固有デバフ・ドロップアイテムを実装しています。
+'''
+
+[[dependencies.${mod_id}]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47.2,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="geckolib"
+    mandatory=true
+    versionRange="[4.4,)"
+    ordering="AFTER"
+    side="BOTH"

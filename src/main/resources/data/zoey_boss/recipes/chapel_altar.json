@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ARA",
+    "DSD",
+    "CCC"
+  ],
+  "key": {
+    "A": { "item": "minecraft:amethyst_shard" },
+    "R": { "item": "minecraft:redstone_block" },
+    "D": { "item": "minecraft:deepslate_bricks" },
+    "S": { "item": "minecraft:soul_lantern" },
+    "C": { "item": "minecraft:crying_obsidian" }
+  },
+  "result": {
+    "item": "zoey_boss:chapel_altar",
+    "count": 1
+  }
+}

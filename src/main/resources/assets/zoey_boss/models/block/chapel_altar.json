@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "zoey_boss:block/chapel_altar_top",
+    "side": "zoey_boss:block/chapel_altar_side",
+    "bottom": "zoey_boss:block/chapel_altar_bottom"
+  }
+}

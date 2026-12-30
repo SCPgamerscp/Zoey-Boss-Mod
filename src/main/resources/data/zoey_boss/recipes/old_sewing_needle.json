@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "  I",
+    " S ",
+    "R  "
+  ],
+  "key": {
+    "I": { "item": "minecraft:iron_ingot" },
+    "S": { "item": "minecraft:soul_torch" },
+    "R": { "item": "minecraft:redstone" }
+  },
+  "result": {
+    "item": "zoey_boss:old_sewing_needle",
+    "count": 1
+  }
+}

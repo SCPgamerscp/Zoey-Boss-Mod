@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "zoey_boss:item/soulflame_silver_needle"
+  }
+}

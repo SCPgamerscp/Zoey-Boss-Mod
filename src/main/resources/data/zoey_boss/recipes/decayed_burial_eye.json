@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "RRR",
+    "RSR",
+    "RRR"
+  ],
+  "key": {
+    "R": { "item": "minecraft:rotten_flesh" },
+    "S": { "item": "minecraft:spider_eye" }
+  },
+  "result": {
+    "item": "zoey_boss:decayed_burial_eye",
+    "count": 1
+  }
+}

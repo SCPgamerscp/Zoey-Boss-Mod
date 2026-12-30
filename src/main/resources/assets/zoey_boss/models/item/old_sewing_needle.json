@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "zoey_boss:item/old_sewing_needle"
+  }
+}
